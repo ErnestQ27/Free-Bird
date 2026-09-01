@@ -12,3 +12,7 @@ BOM:
 8. Arduino Nano ESP32
 9. WS2812 IP65 60LEDs/m strip
 10. 2-part epoxy resin
+
+CAD model:
+https://cad.onshape.com/documents/6a030e749b9e417dc07f195d/w/a6d572bb3e69e394b3097880/e/f861ec182211634bc0046121?renderMode=0&uiState=6a96f4b587138f076cdc0622 
+<img width="989" height="226" alt="image" src="https://github.com/user-attachments/assets/870d2431-e484-4cb7-8cb4-1f9063bae229" />
